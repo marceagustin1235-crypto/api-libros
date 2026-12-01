@@ -1,0 +1,8 @@
+[
+  { "id": 1, "titulo": "Cien años de soledad", "categoria": "Novela", "precio": 15000, "stock": 10 },
+  { "id": 2, "titulo": "El Aleph", "categoria": "Cuento", "precio": 9000, "stock": 5 },
+  { "id": 3, "titulo": "Rayuela", "categoria": "Novela", "precio": 13500, "stock": 7 },
+  { "id": 4, "titulo": "Clean Code", "categoria": "Tecnología", "precio": 32000, "stock": 3 },
+  { "id": 5, "titulo": "Sapiens", "categoria": "Historia", "precio": 20000, "stock": 8 },
+  { "id": 6, "titulo": "El Principito", "categoria": "Infantil", "precio": 7000, "stock": 12 }
+]

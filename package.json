@@ -1,0 +1,13 @@
+{
+  "name": "api-libros",
+  "version": "1.0.0",
+  "description": "Trabajo Final Integrador - API RESTful con Node.js y Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
